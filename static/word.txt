@@ -1,0 +1,16 @@
+오픈 인프라,openinfra
+브이엠웨어,vmware
+오픈스택,openstack
+클라우드 네이티브, cloud native
+엠엘옵스, ML Ops
+워크플로우, workflow
+브이피씨,vpc
+케이제로에스,k0s
+디스트리뷰션, distribution
+샌드박스,sandbox
+쿠버네티스, kubernetes
+깃헙, github
+데브옵스, devops
+오픈소스, opensource
+프레임워크,framework
+오퍼레이터,operator
